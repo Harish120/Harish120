@@ -1,6 +1,6 @@
 # Hi, I'm Harish 👋
 
-Senior Full Stack Developer based in Sydney, NSW — 8+ years building and scaling web applications across fintech, CRM, and e-commerce platforms. I work mainly in PHP (Laravel, Yii2) and modern JavaScript (React, Next.js, NestJS, Vue), and I care most about clean architecture, performance, and shipping things that actually hold up in production.
+Senior Full Stack Developer based in Sydney, NSW with over 8+ years building and scaling web applications across fintech, CRM, and e-commerce platforms. I work mainly in PHP (Laravel, Yii2) and modern JavaScript (React, Next.js, NestJS, Vue), and I care most about clean architecture, performance, and shipping things that actually hold up in production.
 
 - 🚀 Building **Quizbrainly**, a multi-tenant SaaS quiz platform (NestJS, Next.js, PostgreSQL, Redis)
 - 🌱 Also maintaining **[disaster.entokode.com](https://disaster.entokode.com)**, a public disaster-information portal for Nepal (Laravel, Next.js, MySQL)
